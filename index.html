@@ -5,30 +5,39 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stikka · Stickers para WhatsApp con IA</title>
 <meta name="description" content="Convierte tus fotos en stickers con IA, decóralos y mándalos a WhatsApp en segundos.">
-<meta name="theme-color" content="#3D5AFE">
+<meta name="theme-color" content="#0B0A10">
 <meta property="og:title" content="Stikka · Stickers para WhatsApp con IA">
 <meta property="og:description" content="Convierte tus fotos en stickers con IA, decóralos y mándalos a WhatsApp en segundos.">
-<meta property="og:image" content="assets/img/home.webp">
+<meta property="og:image" content="assets/img/home_dark.webp">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; connect-src https://stikka-api.azurewebsites.net; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="assets/stickers/sheet1_1.webp">
+<script src="assets/theme.js"></script>
 <link rel="stylesheet" href="assets/site.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
-<div class="glow" style="width:700px;height:520px;left:-200px;top:-260px;background:var(--glow1)"></div>
-<div class="glow" style="width:520px;height:520px;right:-140px;top:-120px;background:var(--glow2);opacity:.7"></div>
+<div class="glow g1"></div>
+<div class="glow g2"></div><div class="glow g3"></div>
 <header class="wrap nav">
-  <a class="brand" href="index.html" aria-label="Stikka, inicio">stikka<span aria-hidden="true"><i style="background:#3D5AFE"></i> <i style="background:#FF3D7F"></i> <i style="background:#FFC93C"></i></span></a>
-  <nav class="links" aria-label="Principal"><a href="index.html" aria-current="page">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a href="ia.html">IA</a><a href="ayuda.html">Ayuda</a><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.stikka.app">Descargar gratis</a></nav>
+  <a class="brand" href="index.html" aria-label="Stikka, inicio">stikka<span aria-hidden="true"><i class="d1"></i> <i class="d2"></i> <i class="d3"></i></span></a>
+  <nav class="links" id="menu" aria-label="Principal"><a href="index.html" aria-current="page">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a href="ia.html">IA</a><a href="ayuda.html">Ayuda</a></nav>
+  <div class="nav-actions">
+    <div class="theme-toggle" role="group" aria-label="Tema">
+      <button type="button" data-theme-set="light" aria-label="Modo claro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      <button type="button" data-theme-set="dark" aria-label="Modo oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
+    </div>
+    <a class="btn btn-primary nav-cta" href="https://play.google.com/store/apps/details?id=com.stikka.app">Descargar gratis</a>
+    <button type="button" class="menu-btn" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h9"/></svg></button>
+  </div>
 </header>
 <main id="main">
 
 <div class="wrap hero">
   <div class="copy">
     <span class="tag" style="justify-self:start">✦ GRATIS PARA ANDROID</span>
-    <h1>Stickers que hablan por ti</h1>
+    <h1>Stickers que <span class="hl">hablan por ti</span></h1>
     <p class="lead">Convierte tus fotos en stickers con IA, decóralos y mándalos a WhatsApp en segundos. Sin complicaciones y sin marcas de agua.</p>
     <div class="ctas">
       <a class="btn play" href="https://play.google.com/store/apps/details?id=com.stikka.app"><svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path d="M1 1.5 15 14 1 26.5c-.6-.3-1-1-1-1.8V3.3C0 2.5.4 1.8 1 1.5Z" fill="#00D7FE"/><path d="m19.5 9.8-4.5 4.2 4.5 4.2 5-2.8c1.3-.8 1.3-2.4 0-3.1l-5-2.5Z" fill="#FFCE00"/><path d="M1 1.5c.4-.2 1-.2 1.5.1l17 8.2L15 14 1 1.5Z" fill="#00F076"/><path d="M15 14l4.5 4.2-17 8.2c-.5.3-1.1.3-1.5.1L15 14Z" fill="#F83C4C"/></svg><span><small>DISPONIBLE EN</small><b>Google Play</b></span></a>
@@ -37,7 +46,7 @@
     <div class="proof"><span class="avs"><img src="assets/img/avatar_1.webp" alt="" width="40" height="40"><img src="assets/img/avatar_2.webp" alt="" width="40" height="40"><img src="assets/img/avatar_3.webp" alt="" width="40" height="40"><img src="assets/img/avatar_4.webp" alt="" width="40" height="40"></span>Hecho en México · Recorte con IA en tu teléfono</div>
   </div>
   <div class="stage" aria-hidden="true">
-    <div class="phone"><img src="assets/img/home.webp" alt="" width="390" height="844"></div>
+    <div class="phone"><img class="only-dark" src="assets/img/home_dark.webp" alt="" width="390" height="844"><img class="only-light" src="assets/img/home_light.webp" alt="" width="390" height="844" loading="lazy"></div>
     <img class="float" src="assets/stickers/sheet1_1.webp" alt="" style="width:170px;left:-10px;top:70px;rotate:-12deg">
     <img class="float" src="assets/stickers/sheet3_5.webp" alt="" style="width:150px;right:-20px;top:10px;rotate:12deg;animation-delay:-2s">
     <img class="float" src="assets/stickers/sheet2_4.webp" alt="" style="width:140px;right:-10px;top:520px;rotate:-8deg;animation-delay:-4s">
@@ -48,9 +57,9 @@
 <section id="funciones" class="wrap">
   <div class="center"><p class="eyebrow">Funciones</p><h2 style="max-width:760px">Todo lo que necesitas para tus stickers</h2></div>
   <div class="grid3">
-    <article class="card feature"><div class="media" style="background:linear-gradient(135deg,#3D5AFE,#7A3DFF)"><img src="assets/stickers/zz_dog_sticker.webp" alt="" width="200" height="200" loading="lazy"></div><h3>Quita el fondo con IA</h3><p>Elige una foto y la IA recorta a la persona o mascota en un toque, directo en tu teléfono.</p></article>
-    <article class="card feature"><div class="media" style="background:linear-gradient(135deg,#FF7AA8,#FF3D7F 60%,#FF8A3D)"><img src="assets/stickers/sheet3_5.webp" alt="" width="200" height="200" loading="lazy"></div><h3>Decora a tu estilo</h3><p>Agrega texto con contorno, borde blanco y emojis. Tú decides cómo se ve.</p></article>
-    <article class="card feature"><div class="media" style="background:linear-gradient(135deg,#FFD54A,#FFC93C 60%,#FF9F2E)"><img src="assets/stickers/sheet1_1.webp" alt="" width="200" height="200" loading="lazy"></div><h3>Directo a WhatsApp</h3><p>Arma paquetes de 3 a 30 stickers y agrégalos a WhatsApp con un botón.</p></article>
+    <article class="card feature"><div class="media" data-m="1"><img src="assets/stickers/zz_dog_sticker.webp" alt="" width="200" height="200" loading="lazy"></div><h3>Quita el fondo con IA</h3><p>Elige una foto y la IA recorta a la persona o mascota en un toque, directo en tu teléfono.</p></article>
+    <article class="card feature"><div class="media" data-m="2"><img src="assets/stickers/sheet3_5.webp" alt="" width="200" height="200" loading="lazy"></div><h3>Decora a tu estilo</h3><p>Agrega texto con contorno, borde blanco y emojis. Tú decides cómo se ve.</p></article>
+    <article class="card feature"><div class="media" data-m="3"><img src="assets/stickers/sheet1_1.webp" alt="" width="200" height="200" loading="lazy"></div><h3>Directo a WhatsApp</h3><p>Arma paquetes de 3 a 30 stickers y agrégalos a WhatsApp con un botón.</p></article>
   </div>
 </section>
 
@@ -60,14 +69,14 @@
       <p class="eyebrow">Cómo funciona</p>
       <h2>Tu sticker listo en 3 pasos</h2>
       <div style="display:flex;gap:16px;margin-top:20px">
-        <img src="assets/img/cutout.webp" alt="Pantalla de Stikka quitando el fondo de una foto" width="180" height="390" style="width:44%;border-radius:28px;box-shadow:var(--shadow)" loading="lazy">
-        <img src="assets/img/decorate.webp" alt="Pantalla de Stikka para decorar un sticker con texto" width="180" height="390" style="width:44%;border-radius:28px;box-shadow:var(--shadow);margin-top:40px" loading="lazy">
+        <img class="only-dark" src="assets/img/cutout_dark.webp" alt="Pantalla de Stikka quitando el fondo de una foto" width="180" height="390" style="width:44%;border-radius:28px;box-shadow:var(--shadow)" loading="lazy"><img class="only-light" src="assets/img/cutout_light.webp" alt="Pantalla de Stikka quitando el fondo de una foto" width="180" height="390" style="width:44%;border-radius:28px;box-shadow:var(--shadow)" loading="lazy">
+        <img class="only-dark" src="assets/img/decorate_dark.webp" alt="Pantalla de Stikka para decorar un sticker con texto" width="180" height="390" style="width:44%;border-radius:28px;box-shadow:var(--shadow);margin-top:40px" loading="lazy"><img class="only-light" src="assets/img/decorate_light.webp" alt="Pantalla de Stikka para decorar un sticker con texto" width="180" height="390" style="width:44%;border-radius:28px;box-shadow:var(--shadow);margin-top:40px" loading="lazy">
       </div>
     </div>
     <ol>
-      <li><span class="n" style="background:var(--grad);color:#fff">1</span><div><h3>Elige una foto</h3><p>De tu galería o con la cámara.</p></div></li>
-      <li><span class="n" style="background:#FFE3EC">2</span><div><h3>Recorta y decora</h3><p>La IA quita el fondo; tú pones el texto.</p></div></li>
-      <li><span class="n" style="background:#FFF2CC">3</span><div><h3>Mándalo a WhatsApp</h3><p>Guárdalo en un paquete y agrégalo.</p></div></li>
+      <li><span class="n n1">1</span><div><h3>Elige una foto</h3><p>De tu galería o con la cámara.</p></div></li>
+      <li><span class="n n2">2</span><div><h3>Recorta y decora</h3><p>La IA quita el fondo; tú pones el texto.</p></div></li>
+      <li><span class="n n3">3</span><div><h3>Mándalo a WhatsApp</h3><p>Guárdalo en un paquete y agrégalo.</p></div></li>
     </ol>
   </div>
 </section>
@@ -84,11 +93,11 @@
 
 <section class="wrap">
   <div class="cta">
-    <div class="glow" style="width:500px;height:500px;right:-100px;top:-150px;background:#8FA2FF;opacity:.5;z-index:0"></div>
+    <div class="glow cta-glow"></div>
     <div style="position:relative;display:grid;gap:18px">
       <h2>Descarga Stikka gratis</h2>
       <p class="lead" style="color:#fff">Disponible para Android. Pronto en iPhone.</p>
-      <a class="btn play" style="justify-self:start;background:#12131A;color:#fff" href="https://play.google.com/store/apps/details?id=com.stikka.app"><span><small>DISPONIBLE EN</small><b>Google Play</b></span></a>
+      <a class="btn play play-dark" style="justify-self:start" href="https://play.google.com/store/apps/details?id=com.stikka.app"><span><small>DISPONIBLE EN</small><b>Google Play</b></span></a>
     </div>
     <div class="art" aria-hidden="true">
       <img class="float" src="assets/stickers/sheet1_9.webp" alt="" style="width:170px;left:0;top:60px;rotate:-12deg">

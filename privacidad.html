@@ -5,23 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aviso de privacidad · Stikka</title>
 <meta name="description" content="Aviso de privacidad de Stikka.">
-<meta name="theme-color" content="#3D5AFE">
+<meta name="theme-color" content="#0B0A10">
 <meta property="og:title" content="Aviso de privacidad · Stikka">
 <meta property="og:description" content="Aviso de privacidad de Stikka.">
-<meta property="og:image" content="assets/img/home.webp">
+<meta property="og:image" content="assets/img/home_dark.webp">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; connect-src https://stikka-api.azurewebsites.net; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="assets/stickers/sheet1_1.webp">
+<script src="assets/theme.js"></script>
 <link rel="stylesheet" href="assets/site.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
-<div class="glow" style="width:700px;height:520px;left:-200px;top:-260px;background:var(--glow1)"></div>
-<div class="glow" style="width:520px;height:520px;right:-140px;top:-120px;background:var(--glow2);opacity:.7"></div>
+<div class="glow g1"></div>
+<div class="glow g2"></div><div class="glow g3"></div>
 <header class="wrap nav">
-  <a class="brand" href="index.html" aria-label="Stikka, inicio">stikka<span aria-hidden="true"><i style="background:#3D5AFE"></i> <i style="background:#FF3D7F"></i> <i style="background:#FFC93C"></i></span></a>
-  <nav class="links" aria-label="Principal"><a href="index.html">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html" aria-current="page">Privacidad</a><a href="ia.html">IA</a><a href="ayuda.html">Ayuda</a><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.stikka.app">Descargar gratis</a></nav>
+  <a class="brand" href="index.html" aria-label="Stikka, inicio">stikka<span aria-hidden="true"><i class="d1"></i> <i class="d2"></i> <i class="d3"></i></span></a>
+  <nav class="links" id="menu" aria-label="Principal"><a href="index.html">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html" aria-current="page">Privacidad</a><a href="ia.html">IA</a><a href="ayuda.html">Ayuda</a></nav>
+  <div class="nav-actions">
+    <div class="theme-toggle" role="group" aria-label="Tema">
+      <button type="button" data-theme-set="light" aria-label="Modo claro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      <button type="button" data-theme-set="dark" aria-label="Modo oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
+    </div>
+    <a class="btn btn-primary nav-cta" href="https://play.google.com/store/apps/details?id=com.stikka.app">Descargar gratis</a>
+    <button type="button" class="menu-btn" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h9"/></svg></button>
+  </div>
 </header>
 <main id="main">
 <div class="wrap page-head">
@@ -37,17 +46,18 @@
 <tr><td>Contraseña (solo una huella cifrada con scrypt)</td><td>Iniciar sesión de forma segura</td><td>Sí, si creas cuenta</td></tr>
 <tr><td>Nombre visible, usuario y descripción</td><td>Mostrar tu perfil</td><td>Nombre sí; descripción no</td></tr>
 <tr><td>Fecha de aceptación de términos y confirmación de edad</td><td>Cumplir la ley y estos términos</td><td>Sí</td></tr>
-<tr><td>Paquetes y stickers que decidas subir</td><td>Guardarlos en la nube y, si lo eliges, mostrarlos públicamente</td><td>No</td></tr>
+<tr><td>Paquetes que decidas publicar (función próxima; hoy no se sube nada)</td><td>Mostrarlos a otros usuarios, solo si tú lo eliges</td><td>No</td></tr>
 <tr><td>Reportes que envíes</td><td>Moderar contenido</td><td>No</td></tr>
 <tr><td>Huella cifrada de tu IP, fecha de inicio de sesión</td><td>Proteger tu cuenta (límites de intentos, bloqueos por abuso)</td><td>Sí</td></tr>
 <tr><td>Datos técnicos de errores y rendimiento (sin tu contenido)</td><td>Que la app funcione bien</td><td>Sí</td></tr>
 </tbody></table>
+<p><strong>Los stickers que creas se guardan solo en tu teléfono</strong>; no los subimos a nuestros servidores. Cuando agregas un paquete a WhatsApp, WhatsApp guarda su propia copia.</p>
 <p>Puedes usar Stikka <strong>sin cuenta</strong> (modo invitado): en ese caso no recibimos datos personales tuyos y tus paquetes se guardan solo en tu teléfono.</p>
 <div class="note">📱 Tus fotos no salen de tu teléfono para quitar el fondo: el recorte con IA (Google ML Kit) ocurre en el dispositivo.</div><h2 id="permisos">3. Permisos del teléfono</h2><ul><li><strong>Fotos / galería:</strong> solo las que tú eliges, para crear stickers.</li>
 <li><strong>Cámara:</strong> solo si decides tomar una foto.</li>
 <li><strong>Internet:</strong> para tu cuenta y el catálogo.</li></ul>
 <p>No accedemos a tus contactos, ubicación, micrófono ni a tus chats de WhatsApp.</p><h2 id="uso">4. Para qué usamos tus datos</h2><p>Para darte el servicio, mantener tu cuenta segura, prevenir abusos y fraudes, moderar el contenido reportado, atender tus solicitudes y cumplir obligaciones legales. <strong>No usamos tus fotos ni tus stickers para entrenar modelos de IA.</strong></p><h2 id="terceros">5. Con quién se comparten</h2><table><thead><tr><th>Proveedor</th><th>Para qué</th></tr></thead><tbody>
-<tr><td>Microsoft Azure (EE. UU.)</td><td>Alojar la base de datos de cuentas, los paquetes en la nube y la API, con cifrado en tránsito y en reposo.</td></tr>
+<tr><td>Microsoft Azure (EE. UU.)</td><td>Alojar la base de datos de cuentas, la API y el catálogo de stickers (que tu teléfono descarga y guarda en una caché temporal), con cifrado en tránsito y en reposo.</td></tr>
 <tr><td>Google (Play Store, ML Kit)</td><td>Distribuir la app. ML Kit funciona en tu teléfono; el modelo se descarga de Google.</td></tr>
 <tr><td>WhatsApp</td><td>Solo recibe los paquetes que tú decides agregar, desde tu teléfono.</td></tr>
 </tbody></table>

@@ -5,23 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Página no encontrada · Stikka</title>
 <meta name="description" content="Página no encontrada.">
-<meta name="theme-color" content="#3D5AFE">
+<meta name="theme-color" content="#0B0A10">
 <meta property="og:title" content="Página no encontrada · Stikka">
 <meta property="og:description" content="Página no encontrada.">
-<meta property="og:image" content="assets/img/home.webp">
+<meta property="og:image" content="assets/img/home_dark.webp">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; connect-src https://stikka-api.azurewebsites.net; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="assets/stickers/sheet1_1.webp">
+<script src="assets/theme.js"></script>
 <link rel="stylesheet" href="assets/site.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
-<div class="glow" style="width:700px;height:520px;left:-200px;top:-260px;background:var(--glow1)"></div>
-<div class="glow" style="width:520px;height:520px;right:-140px;top:-120px;background:var(--glow2);opacity:.7"></div>
+<div class="glow g1"></div>
+<div class="glow g2"></div><div class="glow g3"></div>
 <header class="wrap nav">
-  <a class="brand" href="index.html" aria-label="Stikka, inicio">stikka<span aria-hidden="true"><i style="background:#3D5AFE"></i> <i style="background:#FF3D7F"></i> <i style="background:#FFC93C"></i></span></a>
-  <nav class="links" aria-label="Principal"><a href="index.html">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a href="ia.html">IA</a><a href="ayuda.html">Ayuda</a><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.stikka.app">Descargar gratis</a></nav>
+  <a class="brand" href="index.html" aria-label="Stikka, inicio">stikka<span aria-hidden="true"><i class="d1"></i> <i class="d2"></i> <i class="d3"></i></span></a>
+  <nav class="links" id="menu" aria-label="Principal"><a href="index.html">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a href="ia.html">IA</a><a href="ayuda.html">Ayuda</a></nav>
+  <div class="nav-actions">
+    <div class="theme-toggle" role="group" aria-label="Tema">
+      <button type="button" data-theme-set="light" aria-label="Modo claro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      <button type="button" data-theme-set="dark" aria-label="Modo oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
+    </div>
+    <a class="btn btn-primary nav-cta" href="https://play.google.com/store/apps/details?id=com.stikka.app">Descargar gratis</a>
+    <button type="button" class="menu-btn" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h9"/></svg></button>
+  </div>
 </header>
 <main id="main">
 <div class="wrap center" style="padding:80px 0"><img src="assets/stickers/sheet1_5.webp" alt="" width="180"><h1 style="font-size:56px">Ups, esta página no existe</h1><a class="btn btn-primary" href="index.html">Volver al inicio</a></div>
