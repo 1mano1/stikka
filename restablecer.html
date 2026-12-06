@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cambiar contraseña · Stikka</title>
+<meta name="description" content="Crea una nueva contraseña para tu cuenta de Stikka.">
+<meta name="theme-color" content="#F7F5FF">
+<meta property="og:title" content="Cambiar contraseña · Stikka">
+<meta property="og:description" content="Crea una nueva contraseña para tu cuenta de Stikka.">
+<meta property="og:image" content="assets/img/home_dark.webp">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; frame-src 'none'; connect-src https://stikka-api-4fqgvca2p3yy6.azurewebsites.net; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/stickers/sheet1_1.webp">
+<script src="assets/theme.js?v=34e74b52"></script>
+<link rel="stylesheet" href="assets/site.css?v=8b7887af">
+<meta name="robots" content="noindex"><script src="assets/reset.js?v=b1ca09d8" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="fx" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div></div>
+<header class="wrap nav">
+  <a class="brand" href="index.html" aria-label="Stikka, inicio">stikka<span aria-hidden="true"><i class="d1"></i> <i class="d2"></i> <i class="d3"></i></span></a>
+  <nav class="links" id="menu" aria-label="Principal"><a href="index.html">Inicio</a><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a href="ia.html">IA</a><a href="ayuda.html">Ayuda</a></nav>
+  <div class="nav-actions">
+    <div class="theme-toggle" role="group" aria-label="Tema">
+      <button type="button" data-theme-set="light" aria-label="Modo claro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg></button>
+      <button type="button" data-theme-set="dark" aria-label="Modo oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
+    </div>
+    <a class="btn btn-primary nav-cta" href="https://play.google.com/store/apps/details?id=com.stikka.app">Descargar gratis</a>
+    <button type="button" class="menu-btn" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h9"/></svg></button>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap auth-wrap">
+  <section id="ask" class="auth-step">
+    <span class="stk-ic stk-v auth-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8.7-8.7M17 6l2.5 2.5M14.5 8.5 17 11"/></svg></span>
+    <p class="eyebrow" data-expired hidden>Stikka · Enlace vencido</p>
+    <h1 data-title>¿Olvidaste tu contraseña?</h1>
+    <p class="lead" data-text>No pasa nada. Escribe el correo de tu cuenta y te mandamos un enlace para que crees una nueva.</p>
+    <form class="form" id="ask-form" novalidate>
+      <label>Correo<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+      <div class="msg" role="status" aria-live="polite" hidden></div>
+      <button class="btn btn-primary" type="submit">Mandar enlace</button>
+      <p class="muted" style="margin:0">¿Ya no usas ese correo? Escríbenos a <a href="mailto:soporte.imanlabs@gmail.com?subject=No%20puedo%20entrar%20a%20mi%20cuenta">soporte.imanlabs@gmail.com</a> y te ayudamos.</p>
+    </form>
+  </section>
+  <section id="sent" class="auth-step center" hidden>
+    <span class="stk-ic stk-t auth-ic auth-ic-lg"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+    <h1>Revisa tu correo</h1>
+    <p class="lead">Si hay una cuenta con <strong data-email></strong>, te llegará un enlace para cambiar tu contraseña. Sirve por 1 hora.</p>
+    <p class="muted">¿No te llega? Busca en Spam o en Promociones.</p>
+  </section>
+  <section id="new" class="auth-step" hidden>
+    <p class="eyebrow">Stikka · Nueva contraseña</p>
+    <h1>Crea tu nueva contraseña</h1>
+    <p class="lead">Es para tu cuenta <strong data-email></strong>.</p>
+    <form class="form" id="new-form" novalidate>
+      <label for="pw1">Nueva contraseña</label>
+      <div class="pw-field"><input id="pw1" type="password" name="password" autocomplete="new-password" required minlength="8" maxlength="128" aria-describedby="pw-rule">
+        <button type="button" class="pw-toggle" aria-controls="pw1" aria-pressed="false" aria-label="Mostrar contraseña">
+          <svg class="eye-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+          <svg class="eye-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.6A9.7 9.7 0 0 1 12 5.5c6 0 9.5 6.5 9.5 6.5a17 17 0 0 1-3 3.8M6.3 6.6A16.6 16.6 0 0 0 2.5 12S6 18.5 12 18.5c1.6 0 3-.4 4.2-1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+        </button></div>
+      <ul class="pw-rules" id="pw-rule"><li data-rule="len">Al menos 8 caracteres</li><li data-rule="mix">Letras y números</li></ul>
+      <label>Escríbela otra vez<input id="pw2" type="password" name="confirm" autocomplete="new-password" required maxlength="128"></label>
+      <div class="msg" role="status" aria-live="polite" hidden></div>
+      <button class="btn btn-primary" type="submit">Guardar contraseña</button>
+      <p class="muted" style="margin:0">Al guardarla, se cierra tu sesión en todos tus celulares para que nadie más pueda entrar.</p>
+    </form>
+  </section>
+  <section id="done" class="auth-step center" hidden>
+    <span class="stk-ic stk-t auth-ic auth-ic-lg"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+    <h1>Listo, ya cambiaste tu contraseña</h1>
+    <p class="lead">Abre Stikka e inicia sesión con tu contraseña nueva. Te mandamos un correo para avisarte del cambio.</p>
+    <a class="btn btn-primary" data-open-app href="intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;package=com.stikka.app;S.browser_fallback_url=https%3A%2F%2F1mano1.github.io%2Fstikka%2F;end"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg>Abrir Stikka</a>
+  </section>
+  <noscript><p class="msg err">Para cambiar tu contraseña necesitas activar JavaScript en tu navegador.</p></noscript>
+</div>
+
+</main>
+<footer>
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="index.html">stikka</a>
+      <p>Stickers para WhatsApp hechos en México por <a class="by" href="https://1mano1.github.io/" rel="noopener">ImanLabs</a>.<br>Stikka no tiene relación con WhatsApp ni con Meta.</p>
+      <p>© 2026 Stikka</p>
+    </div>
+    <div><h2 class="fh">Producto</h2><a href="index.html#funciones">Funciones</a><a href="index.html#como">Cómo funciona</a><a href="https://play.google.com/store/apps/details?id=com.stikka.app">Descargar</a></div>
+    <div><h2 class="fh">Legal</h2><a href="terminos.html">Términos de uso</a><a href="privacidad.html">Aviso de privacidad</a><a href="ia.html">Uso de IA</a></div>
+    <div><h2 class="fh">Ayuda</h2><a href="eliminar-cuenta.html">Eliminar mi cuenta</a><a href="ayuda.html#reportar">Reportar contenido</a><a href="ayuda.html">Contacto</a></div>
+  </div>
+</footer>
+</body>
+</html>
