@@ -1,4 +1,4 @@
-// Tema claro/oscuro. Oscuro por defecto (dirección "A · Neón nocturno"); se recuerda la elección.
+// Tema claro/oscuro de la dirección "A · Neón nocturno". Claro por defecto; se recuerda la elección.
 (() => {
   const KEY = 'stikka-theme';
   const root = document.documentElement;
@@ -6,7 +6,7 @@
   try { saved = localStorage.getItem(KEY); } catch { /* modo privado */ }
   const q = new URLSearchParams(location.search).get('tema'); // ?tema=claro|oscuro para compartir
   if (q === 'claro' || q === 'oscuro') saved = q === 'claro' ? 'light' : 'dark';
-  root.dataset.theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+  root.dataset.theme = saved === 'light' || saved === 'dark' ? saved : 'light';
 
   const sync = () => {
     document.querySelectorAll('[data-theme-set]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.themeSet === root.dataset.theme)));

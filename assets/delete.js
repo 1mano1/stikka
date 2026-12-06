@@ -1,6 +1,6 @@
 // Formulario web de eliminación de cuenta → POST {API}/account/delete
 (() => {
-  const API = 'https://stikka-api.azurewebsites.net/api';
+  const API = 'https://stikka-api-4fqgvca2p3yy6.azurewebsites.net/api';
   const form = document.getElementById('del');
   const msg = document.getElementById('msg');
   const show = (text, ok) => { msg.className = 'msg ' + (ok ? 'ok' : 'err'); msg.textContent = text; };
