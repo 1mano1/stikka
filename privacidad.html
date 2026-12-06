@@ -39,7 +39,7 @@
 </div>
 <div class="wrap legal">
   <nav class="toc" aria-label="En esta página"><p>EN ESTA PÁGINA</p><a href="#quienes">1. Quiénes somos</a><a href="#datos">2. Datos que recogemos</a><a href="#permisos">3. Permisos del teléfono</a><a href="#uso">4. Para qué usamos tus datos</a><a href="#terceros">5. Con quién se comparten</a><a href="#seguridad">6. Seguridad</a><a href="#retencion">7. Cuánto tiempo los guardamos</a><a href="#derechos">8. Tus derechos (ARCO)</a><a href="#menores">9. Menores de edad</a><a href="#cambios">10. Cambios a este aviso</a></nav>
-  <article class="doc"><h2 id="quienes">1. Quiénes somos</h2><p>Stikka (“nosotros”) es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares. Contacto: <a href="mailto:soporte.imanlabs@gmail.com">soporte.imanlabs@gmail.com</a>.</p><h2 id="datos">2. Datos que recogemos</h2><p>Solo pedimos lo necesario para que la app funcione. <strong>Nunca vendemos tus datos</strong> ni los usamos para publicidad personalizada.</p>
+  <article class="doc"><h2 id="quienes">1. Quiénes somos</h2><p>Stikka (“nosotros”) es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares. Contacto: <a href="mailto:soporte.imanlabs@gmail.com">soporte.imanlabs@gmail.com</a>.</p><h2 id="datos">2. Datos que recogemos</h2><p>Solo pedimos lo necesario para que la app funcione. <strong>Nunca vendemos tus datos.</strong> La versión gratis muestra anuncios de Google AdMob (ver la sección 5).</p>
 <table><thead><tr><th>Dato</th><th>Para qué</th><th>¿Obligatorio?</th></tr></thead><tbody>
 <tr><td>Correo electrónico</td><td>Crear tu cuenta, iniciar sesión, avisos de seguridad</td><td>Sí, si creas cuenta</td></tr>
 <tr><td>Contraseña (solo una huella cifrada con scrypt)</td><td>Iniciar sesión de forma segura</td><td>Sí, si creas cuenta</td></tr>
@@ -49,6 +49,8 @@
 <tr><td>Reportes que envíes</td><td>Moderar contenido</td><td>No</td></tr>
 <tr><td>Huella cifrada de tu IP, fecha de inicio de sesión</td><td>Proteger tu cuenta (límites de intentos, bloqueos por abuso)</td><td>Sí</td></tr>
 <tr><td>Datos técnicos de errores y rendimiento (sin tu contenido)</td><td>Que la app funcione bien</td><td>Sí</td></tr>
+<tr><td>Estado de tu suscripción Plus (plan, fecha de vencimiento y el identificador de compra que entrega Google Play)</td><td>Activar Plus en tu cuenta y evitar fraudes</td><td>Solo si te suscribes</td></tr>
+<tr><td>Identificador de publicidad del teléfono, IP y datos aproximados del dispositivo (los recoge Google AdMob)</td><td>Mostrar anuncios en la versión gratis, medirlos y evitar fraudes</td><td>Solo en la versión gratis; puedes restablecer o eliminar el identificador en los ajustes de Android</td></tr>
 </tbody></table>
 <p><strong>Los stickers que creas se guardan solo en tu teléfono</strong>; no los subimos a nuestros servidores. Cuando agregas un paquete a WhatsApp, WhatsApp guarda su propia copia.</p>
 <p>Puedes usar Stikka <strong>sin cuenta</strong> (modo invitado): en ese caso no recibimos datos personales tuyos y tus paquetes se guardan solo en tu teléfono.</p>
@@ -57,12 +59,14 @@
 <li><strong>Internet:</strong> para tu cuenta y el catálogo.</li></ul>
 <p>No accedemos a tus contactos, ubicación, micrófono ni a tus chats de WhatsApp.</p><h2 id="uso">4. Para qué usamos tus datos</h2><p>Para darte el servicio, mantener tu cuenta segura, prevenir abusos y fraudes, moderar el contenido reportado, atender tus solicitudes y cumplir obligaciones legales. <strong>No usamos tus fotos ni tus stickers para entrenar modelos de IA.</strong></p><h2 id="terceros">5. Con quién se comparten</h2><table><thead><tr><th>Proveedor</th><th>Para qué</th></tr></thead><tbody>
 <tr><td>Microsoft Azure (EE. UU.)</td><td>Alojar la base de datos de cuentas, la API y el catálogo de stickers (que tu teléfono descarga y guarda en una caché temporal), con cifrado en tránsito y en reposo.</td></tr>
-<tr><td>Google (Play Store, ML Kit)</td><td>Distribuir la app. ML Kit funciona en tu teléfono; el modelo se descarga de Google.</td></tr>
+<tr><td>Google (Play Store, Play Billing, ML Kit)</td><td>Distribuir la app y cobrar la suscripción Plus (Google procesa el pago; nosotros solo verificamos con Google que la compra es válida). ML Kit funciona en tu teléfono; el modelo se descarga de Google.</td></tr>
+<tr><td>Google AdMob</td><td>Mostrar anuncios en la versión gratis. AdMob puede usar el identificador de publicidad de tu teléfono; en la Unión Europea, el Reino Unido y otros lugares donde la ley lo pide, te preguntamos antes y puedes cambiar tu elección en Ajustes → <em>Privacidad de anuncios</em>. Los anuncios están limitados a contenido apto para adolescentes. Más información en <a href="https://policies.google.com/technologies/ads?hl=es" rel="noopener">policies.google.com/technologies/ads</a>.</td></tr>
 <tr><td>WhatsApp</td><td>Solo recibe los paquetes que tú decides agregar, desde tu teléfono.</td></tr>
 </tbody></table>
 <p>Fuera de estos casos, solo compartiremos datos si una autoridad competente lo requiere conforme a la ley. Estas transferencias a proveedores no requieren tu consentimiento porque son necesarias para darte el servicio.</p><h2 id="seguridad">6. Seguridad</h2><p>Usamos conexiones cifradas (HTTPS), contraseñas con hash scrypt, sesiones que caducan y se pueden revocar, identidades administradas sin claves en el código, límites de intentos y bloqueo temporal de cuentas ante ataques. Ningún sistema es 100 % seguro, pero trabajamos para proteger tus datos.</p><h2 id="retencion">7. Cuánto tiempo los guardamos</h2><ul><li><strong>Cuenta y perfil:</strong> mientras tengas la cuenta.</li>
 <li><strong>Sesiones:</strong> caducan a los 30 días sin uso.</li>
 <li><strong>Reportes:</strong> se borran automáticamente a los 90 días.</li>
+<li><strong>Datos de suscripción:</strong> mientras tengas la cuenta; el vínculo entre la compra y tu cuenta se borra al eliminarla.</li>
 <li><strong>Registros técnicos:</strong> 30 días.</li>
 <li><strong>Al eliminar tu cuenta</strong> borramos de inmediato tu cuenta, perfil, paquetes en la nube y sesiones.</li></ul><h2 id="derechos">8. Tus derechos (ARCO)</h2><p>Puedes <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong>, <strong>cancelarlos</strong> u <strong>oponerte</strong> a su uso, así como revocar tu consentimiento:</p>
 <ul><li>Editar tu perfil: en la app, Perfil › Editar perfil.</li>
