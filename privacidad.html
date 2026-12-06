@@ -12,8 +12,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'; frame-src 'none'; connect-src https://stikka-api-4fqgvca2p3yy6.azurewebsites.net; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="assets/stickers/sheet1_1.webp">
-<script src="assets/theme.js?v=97d0f649"></script>
-<link rel="stylesheet" href="assets/site.css?v=b98e3a60">
+<script src="assets/theme.js?v=34e74b52"></script>
+<link rel="stylesheet" href="assets/site.css?v=cd159b27">
 
 </head>
 <body>
@@ -42,36 +42,36 @@
   <article class="doc"><h2 id="quienes">1. Quiénes somos</h2><p>Stikka (“nosotros”) es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares. Contacto: <a href="mailto:soporte.imanlabs@gmail.com">soporte.imanlabs@gmail.com</a>.</p><h2 id="datos">2. Datos que recogemos</h2><p>Solo pedimos lo necesario para que la app funcione. <strong>Nunca vendemos tus datos.</strong> La versión gratis muestra anuncios de Google AdMob (ver la sección 5).</p>
 <table><thead><tr><th>Dato</th><th>Para qué</th><th>¿Obligatorio?</th></tr></thead><tbody>
 <tr><td>Correo electrónico</td><td>Crear tu cuenta, iniciar sesión, avisos de seguridad</td><td>Sí, si creas cuenta</td></tr>
-<tr><td>Contraseña (solo una huella cifrada con scrypt)</td><td>Iniciar sesión de forma segura</td><td>Sí, si creas cuenta</td></tr>
+<tr><td>Contraseña (se guarda cifrada; nadie puede leerla)</td><td>Iniciar sesión de forma segura</td><td>Sí, si creas cuenta</td></tr>
 <tr><td>Nombre visible, usuario y descripción</td><td>Mostrar tu perfil</td><td>Nombre sí; descripción no</td></tr>
 <tr><td>Fecha de aceptación de términos y confirmación de edad</td><td>Cumplir la ley y estos términos</td><td>Sí</td></tr>
-<tr><td>Paquetes que decidas publicar (función próxima; hoy no se sube nada)</td><td>Mostrarlos a otros usuarios, solo si tú lo eliges</td><td>No</td></tr>
+<tr><td>Paquetes que decidas publicar (cuando esta opción exista)</td><td>Mostrarlos a otros usuarios, solo si tú lo eliges</td><td>No</td></tr>
 <tr><td>Reportes que envíes</td><td>Moderar contenido</td><td>No</td></tr>
-<tr><td>Huella cifrada de tu IP, fecha de inicio de sesión</td><td>Proteger tu cuenta (límites de intentos, bloqueos por abuso)</td><td>Sí</td></tr>
-<tr><td>Datos técnicos de errores y rendimiento (sin tu contenido)</td><td>Que la app funcione bien</td><td>Sí</td></tr>
-<tr><td>Estado de tu suscripción Plus (plan, fecha de vencimiento y el identificador de compra que entrega Google Play)</td><td>Activar Plus en tu cuenta y evitar fraudes</td><td>Solo si te suscribes</td></tr>
+<tr><td>Tu dirección IP (cifrada) y cuándo inicias sesión</td><td>Proteger tu cuenta de accesos que no son tuyos</td><td>Sí</td></tr>
+<tr><td>Información de fallas de la app (sin tus fotos ni stickers)</td><td>Que la app funcione bien</td><td>Sí</td></tr>
+<tr><td>Tu suscripción a Plus (plan, fecha en que vence y el número de compra de Google Play)</td><td>Activar Plus en tu cuenta y evitar fraudes</td><td>Solo si te suscribes</td></tr>
 <tr><td>Identificador de publicidad del teléfono, IP y datos aproximados del dispositivo (los recoge Google AdMob)</td><td>Mostrar anuncios en la versión gratis, medirlos y evitar fraudes</td><td>Solo en la versión gratis; puedes restablecer o eliminar el identificador en los ajustes de Android</td></tr>
 </tbody></table>
 <p><strong>Los stickers que creas se guardan solo en tu teléfono</strong>; no los subimos a nuestros servidores. Cuando agregas un paquete a WhatsApp, WhatsApp guarda su propia copia.</p>
 <p>Puedes usar Stikka <strong>sin cuenta</strong> (modo invitado): en ese caso no recibimos datos personales tuyos y tus paquetes se guardan solo en tu teléfono.</p>
-<div class="note note-ic"><span class="stk-ic stk-v"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M11 18.3h2"/></svg></span><span>Tus fotos no salen de tu teléfono para quitar el fondo: el recorte con IA (Google ML Kit) ocurre en el dispositivo.</span></div><h2 id="permisos">3. Permisos del teléfono</h2><ul><li><strong>Fotos / galería:</strong> solo las que tú eliges, para crear stickers.</li>
+<div class="note note-ic"><span class="stk-ic stk-v"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M11 18.3h2"/></svg></span><span>Tus fotos no salen de tu celular para quitar el fondo: eso se hace ahí mismo.</span></div><h2 id="permisos">3. Permisos del teléfono</h2><ul><li><strong>Fotos / galería:</strong> solo las que tú eliges, para crear stickers.</li>
 <li><strong>Cámara:</strong> solo si decides tomar una foto.</li>
 <li><strong>Internet:</strong> para tu cuenta y el catálogo.</li></ul>
 <p>No accedemos a tus contactos, ubicación, micrófono ni a tus chats de WhatsApp.</p><h2 id="uso">4. Para qué usamos tus datos</h2><p>Para darte el servicio, mantener tu cuenta segura, prevenir abusos y fraudes, moderar el contenido reportado, atender tus solicitudes y cumplir obligaciones legales. <strong>No usamos tus fotos ni tus stickers para entrenar modelos de IA.</strong></p><h2 id="terceros">5. Con quién se comparten</h2><table><thead><tr><th>Proveedor</th><th>Para qué</th></tr></thead><tbody>
-<tr><td>Microsoft Azure (EE. UU.)</td><td>Alojar la base de datos de cuentas, la API y el catálogo de stickers (que tu teléfono descarga y guarda en una caché temporal), con cifrado en tránsito y en reposo.</td></tr>
-<tr><td>Google (Play Store, Play Billing, ML Kit)</td><td>Distribuir la app y cobrar la suscripción Plus (Google procesa el pago; nosotros solo verificamos con Google que la compra es válida). ML Kit funciona en tu teléfono; el modelo se descarga de Google.</td></tr>
+<tr><td>Microsoft Azure (EE. UU.)</td><td>Guardar las cuentas y los stickers del catálogo. Tu celular descarga el catálogo y lo guarda un tiempo para que cargue más rápido. Todo va cifrado.</td></tr>
+<tr><td>Google (Play Store y pagos)</td><td>Distribuir la app y cobrar la suscripción Plus (Google procesa el pago; nosotros solo verificamos con Google que la compra es válida). El recorte del fondo usa una herramienta de Google que funciona dentro de tu celular.</td></tr>
 <tr><td>Google AdMob</td><td>Mostrar anuncios en la versión gratis. AdMob puede usar el identificador de publicidad de tu teléfono; en la Unión Europea, el Reino Unido y otros lugares donde la ley lo pide, te preguntamos antes y puedes cambiar tu elección en Ajustes → <em>Privacidad de anuncios</em>. Los anuncios están limitados a contenido apto para adolescentes. Más información en <a href="https://policies.google.com/technologies/ads?hl=es" rel="noopener">policies.google.com/technologies/ads</a>.</td></tr>
 <tr><td>WhatsApp</td><td>Solo recibe los paquetes que tú decides agregar, desde tu teléfono.</td></tr>
 </tbody></table>
-<p>Fuera de estos casos, solo compartiremos datos si una autoridad competente lo requiere conforme a la ley. Estas transferencias a proveedores no requieren tu consentimiento porque son necesarias para darte el servicio.</p><h2 id="seguridad">6. Seguridad</h2><p>Usamos conexiones cifradas (HTTPS), contraseñas con hash scrypt, sesiones que caducan y se pueden revocar, identidades administradas sin claves en el código, límites de intentos y bloqueo temporal de cuentas ante ataques. Ningún sistema es 100 % seguro, pero trabajamos para proteger tus datos.</p><h2 id="retencion">7. Cuánto tiempo los guardamos</h2><ul><li><strong>Cuenta y perfil:</strong> mientras tengas la cuenta.</li>
+<p>Fuera de estos casos, solo compartiremos datos si una autoridad competente lo requiere conforme a la ley. Estas transferencias a proveedores no requieren tu consentimiento porque son necesarias para darte el servicio.</p><h2 id="seguridad">6. Seguridad</h2><p>Todo lo que viaja entre tu celular y nosotros va cifrado. Tu contraseña se guarda de forma que nadie la pueda leer, tu sesión se cierra sola si no usas la app en un tiempo y, si alguien intenta entrar muchas veces con contraseñas equivocadas, bloqueamos la cuenta un rato. Ningún sistema es 100 % seguro, pero cuidamos mucho tus datos.</p><h2 id="retencion">7. Cuánto tiempo los guardamos</h2><ul><li><strong>Cuenta y perfil:</strong> mientras tengas la cuenta.</li>
 <li><strong>Sesiones:</strong> caducan a los 30 días sin uso.</li>
 <li><strong>Reportes:</strong> se borran automáticamente a los 90 días.</li>
 <li><strong>Datos de suscripción:</strong> mientras tengas la cuenta; el vínculo entre la compra y tu cuenta se borra al eliminarla.</li>
-<li><strong>Registros técnicos:</strong> 30 días.</li>
-<li><strong>Al eliminar tu cuenta</strong> borramos de inmediato tu cuenta, perfil, paquetes en la nube y sesiones.</li></ul><h2 id="derechos">8. Tus derechos (ARCO)</h2><p>Puedes <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong>, <strong>cancelarlos</strong> u <strong>oponerte</strong> a su uso, así como revocar tu consentimiento:</p>
+<li><strong>Registros de fallas:</strong> 30 días.</li>
+<li><strong>Al eliminar tu cuenta</strong> borramos de inmediato tu cuenta, tu perfil y tus paquetes publicados.</li></ul><h2 id="derechos">8. Tus derechos (ARCO)</h2><p>Puedes <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong>, <strong>cancelarlos</strong> u <strong>oponerte</strong> a su uso, así como revocar tu consentimiento:</p>
 <ul><li>Editar tu perfil: en la app, Perfil › Editar perfil.</li>
-<li>Descargar una copia de tus datos: escríbenos y te la enviamos (la API ya incluye la exportación).</li>
-<li>Eliminar tu cuenta: en la app (Perfil › Ajustes › Eliminar mi cuenta) o en <a href="eliminar-cuenta.html">esta página</a>.</li>
+<li>Pedir una copia de tus datos: escríbenos y te la mandamos.</li>
+<li>Eliminar tu cuenta: en <a href="eliminar-cuenta.html">esta página</a> (desde la app llegas en Perfil › Ajustes › Eliminar mi cuenta).</li>
 <li>Cualquier otra solicitud: <a href="mailto:soporte.imanlabs@gmail.com">soporte.imanlabs@gmail.com</a>. Respondemos en un máximo de 20 días hábiles.</li></ul><h2 id="menores">9. Menores de edad</h2><p>Stikka no está dirigida a menores de 13 años y no recogemos sus datos a sabiendas. Si crees que un menor nos dio sus datos, escríbenos y los borraremos.</p><h2 id="cambios">10. Cambios a este aviso</h2><p>Si cambiamos este aviso de forma importante, te avisaremos en la app antes de que el cambio aplique.</p></article>
 </div>
 </main>
@@ -79,12 +79,12 @@
   <div class="wrap cols">
     <div>
       <a class="brand" href="index.html">stikka</a>
-      <p>Stickers para WhatsApp hechos por <a class="by" href="https://1mano1.github.io/" rel="noopener">ImanLabs</a>.<br>Stikka no está afiliada, patrocinada ni respaldada por WhatsApp ni por Meta.</p>
-      <p>© 2026 Stikka · Hecho por <a class="by" href="https://1mano1.github.io/" rel="noopener">ImanLabs</a></p>
+      <p>Stickers para WhatsApp hechos en México por <a class="by" href="https://1mano1.github.io/" rel="noopener">ImanLabs</a>.<br>Stikka no tiene relación con WhatsApp ni con Meta.</p>
+      <p>© 2026 Stikka</p>
     </div>
-    <div><h4>Producto</h4><a href="index.html#funciones">Funciones</a><a href="index.html#como">Cómo funciona</a><a href="https://play.google.com/store/apps/details?id=com.stikka.app">Descargar</a></div>
-    <div><h4>Legal</h4><a href="terminos.html">Términos de uso</a><a href="privacidad.html">Aviso de privacidad</a><a href="ia.html">Uso de IA</a></div>
-    <div><h4>Ayuda</h4><a href="eliminar-cuenta.html">Eliminar mi cuenta</a><a href="ayuda.html#reportar">Reportar contenido</a><a href="ayuda.html">Contacto</a></div>
+    <div><h2 class="fh">Producto</h2><a href="index.html#funciones">Funciones</a><a href="index.html#como">Cómo funciona</a><a href="https://play.google.com/store/apps/details?id=com.stikka.app">Descargar</a></div>
+    <div><h2 class="fh">Legal</h2><a href="terminos.html">Términos de uso</a><a href="privacidad.html">Aviso de privacidad</a><a href="ia.html">Uso de IA</a></div>
+    <div><h2 class="fh">Ayuda</h2><a href="eliminar-cuenta.html">Eliminar mi cuenta</a><a href="ayuda.html#reportar">Reportar contenido</a><a href="ayuda.html">Contacto</a></div>
   </div>
 </footer>
 </body>
