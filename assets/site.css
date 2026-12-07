@@ -348,3 +348,7 @@ body { position: relative; }
 .pw-rules li.ok { color: var(--success); }
 .pw-rules li.ok::before { opacity: 1; }
 @media (max-width: 640px) { .auth-wrap { padding: 12px 0 48px; } }
+
+/* Paquete compartido */
+.pack-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 10px; width: 100%; max-width: 520px; margin: 8px auto 22px; }
+.pack-grid img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 18px; background: var(--surface, rgba(127,127,127,.08)); padding: 6px; }
